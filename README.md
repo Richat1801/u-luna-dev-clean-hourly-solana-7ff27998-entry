@@ -1,8 +1,8 @@
 # Regime Throttle — Clean Hourly Solana Paper Bot
 
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Node 22](https://img.shields.io/badge/node-22-brightgreen)
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
+[![make.fun bounty](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/Richat1801/u-luna-dev-clean-hourly-solana-7ff27998-entry/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/Richat1801/u-luna-dev-clean-hourly-solana-7ff27998-entry/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
 
 A deterministic hourly paper-trading bot for the make.fun
 `solana-bars-1h` benchmark (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF),
