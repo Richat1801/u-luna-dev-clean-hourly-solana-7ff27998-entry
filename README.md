@@ -7,7 +7,7 @@
 A deterministic hourly paper-trading bot for the make.fun
 `solana-bars-1h` benchmark (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF),
 written for the competition
-[u-luna-dev-clean-hourly-solana-7ff27998](https://make.fun/c/u-luna-dev-clean-hourly-solana-7ff27998).
+[u-luna-dev-clean-hourly-solana-7ff27998](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998).
 Paper money only; no network, no secrets, Node standard library only.
 
 ## Strategy
